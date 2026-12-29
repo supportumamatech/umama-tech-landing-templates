@@ -19,7 +19,7 @@ Welcome to the official repository of high-converting, mobile-responsive landing
 ## ✨ Key Features in Every Template
 - **100% English Content:** Tailored specifically for foreign and international clients.
 - **Floating WhatsApp Button:** A prominent green sticky button (`Order on WhatsApp`) pinned to the bottom-left of every page for instant customer inquiries.
-- **Offer + Price Section:** High-converting promo banner ("Get 10% Off Today") placed right above the footer.
+- **Offer + Price Section:** High-converting promo banner ("Get This Exact Website For Your Business — Only $99, Ready in 48 Hours, Work First Pay Later") placed right above the footer with an "Order on WhatsApp" button.
 - **Interactive Modals & Toasts:** Built-in booking and order request forms with instant success notifications.
 - **Tailwind CSS Styling:** Modern, fast-loading, and completely mobile-responsive designs.
 - **Umama Tech Group Branding:** Professional footer attribution with contact email (`support.umamatech@gmail.com`).
