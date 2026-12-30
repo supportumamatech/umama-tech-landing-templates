@@ -11,6 +11,17 @@
     pintrk('page');
     </script>
     <noscript><img height="1" width="1" style="display:none;" alt="" src="https://ct.pinterest.com/v3/?tid=2612788305057&noscript=1"/></noscript>
+    <!-- TODO: Add your Google Analytics 4 Measurement ID (G-XXXXXXXXXX) to enable GA tracking.
+    Get it from analytics.google.com → Admin → Data Streams.
+    Then uncomment and replace G-XXXXXXXXXX below (and copy to all template pages if wanted):
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@500;600;700;850&display=swap" rel="stylesheet">
     <style>
@@ -274,6 +285,32 @@
         <p class="text-center text-green-400 font-semibold text-sm mt-10">⚡ 100% Satisfaction Guarantee — if it's not what you expected, you don't pay.</p>
     </section>
 
+    <!-- Free Starter Offer Section -->
+    <section class="max-w-7xl mx-auto px-6 py-20 border-t border-slate-800">
+        <div class="bg-gradient-to-br from-green-950/40 to-slate-900 border border-green-500/30 p-8 md:p-14 rounded-[2.5rem] text-center relative overflow-hidden">
+            <div class="absolute -right-10 -top-10 w-64 h-64 bg-green-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            <span class="inline-block bg-green-500/10 text-green-400 text-xs font-bold px-4 py-2 rounded-full border border-green-500/20 uppercase tracking-widest">🎁 Free Offer</span>
+            <h2 class="text-4xl font-outfit font-extrabold text-white mt-4">Free Starter Website for New Businesses</h2>
+            <p class="text-slate-300 mt-3 max-w-2xl mx-auto">Launching a small business? Get a professional <strong class="text-white">3-4 page website completely FREE</strong> — customized with your business name, content & WhatsApp button. All we ask is your honest review.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10 max-w-3xl mx-auto text-left">
+                <div class="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl">
+                    <span class="text-green-400 font-black text-lg">3-4</span>
+                    <p class="text-slate-300 text-sm mt-1">Custom pages (Home, About, Services, Contact)</p>
+                </div>
+                <div class="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl">
+                    <span class="text-green-400 font-black text-lg">✍️</span>
+                    <p class="text-slate-300 text-sm mt-1">Your branding, content & images included</p>
+                </div>
+                <div class="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl">
+                    <span class="text-green-400 font-black text-lg">⭐</span>
+                    <p class="text-slate-300 text-sm mt-1">Pay nothing — just leave us an honest review</p>
+                </div>
+            </div>
+            <a href="https://wa.me/message/36ED2AJDYDUPB1" target="_blank" rel="noopener noreferrer" class="inline-block mt-10 bg-green-500 hover:bg-green-600 text-white font-bold px-10 py-4 rounded-2xl shadow-2xl transition transform hover:scale-105">Claim Your Free Website</a>
+            <p class="text-slate-500 text-xs mt-4 font-semibold">🔥 Only 10 free websites per month — spots fill fast, claim yours today.</p>
+        </div>
+    </section>
+
     <!-- Pricing & Packages Section -->
     <section id="pricing" class="max-w-7xl mx-auto px-6 py-24 border-t border-slate-800">
         <div class="text-center max-w-2xl mx-auto">
@@ -304,7 +341,7 @@
                 <div>
                     <span class="text-xs uppercase tracking-widest font-bold text-indigo-400">Agency Bundle</span>
                     <h3 class="text-2xl font-bold text-white mt-1">All 10 Templates</h3>
-                    <div class="text-4xl font-black text-white mt-4">$199 <span class="text-xs font-normal text-slate-400">/ lifetime</span></div>
+                    <div class="text-4xl font-black text-white mt-4">$399 <span class="text-xs font-normal text-slate-400">/ lifetime</span></div>
                     <ul class="mt-8 space-y-4 text-sm text-slate-300">
                         <li class="flex items-center">✓ All 10 Professional Niche Templates</li>
                         <li class="flex items-center">✓ Full Source Code (Tailwind + HTML)</li>
@@ -399,6 +436,7 @@
             <div class="mt-8 inline-block bg-slate-800 border border-slate-700 px-8 py-5 rounded-3xl text-sm text-slate-300">
                 🚀 Professional web engineering & Pinterest marketing solutions by <strong class="text-indigo-400">Umama Tech Group</strong>.
                 <br>Contact us: <a href="mailto:support.umamatech@gmail.com" class="font-bold text-indigo-400 underline">support.umamatech@gmail.com</a>
+                <br><span class="text-slate-500">Secure payment via Payoneer • Bank Transfer</span>
             </div>
         </div>
     </footer>
@@ -411,6 +449,9 @@
             setTimeout(() => { toast.style.display = 'none'; }, 4000);
             e.target.reset();
         }
+    </script>
+    <script>
+        document.querySelectorAll('a[href*="wa.me"]').forEach(function(a){ a.addEventListener('click', function(){ if(window.pintrk){ pintrk('track','checkout'); } }); });
     </script>
 </body>
 </html>
